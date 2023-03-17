@@ -1,2 +1,3 @@
 Welcome to the TestXCRC wiki!
-[MyFramework.zip](https://github.com/DRybochkin/TestXCRC/files/11005128/MyFramework.zip)
+
+[MyFramework.xcframework.zip](https://github.com/DRybochkin/TestXCRC/files/11006119/MyFramework.xcframework.zip)
